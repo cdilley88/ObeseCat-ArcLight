@@ -28,3 +28,4 @@ Desktop.ini
 *.swp
 # Legacy Godot import metadata (regenerated locally)
 *.import
+*.psd
